@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study and Learn"
+  short_description: "Teach through guidance, not answers"
+  default_prompt: "Use $study-and-learn to help me learn this topic without giving me the full answer."
